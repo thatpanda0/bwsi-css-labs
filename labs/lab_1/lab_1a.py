@@ -11,6 +11,7 @@ def main():
     name = "user" 
 
     print(f"{name}, Welcome to the CSS course!")
-
+    print("(Personal introduction 1.1.3): My name is []. I am in []th grade at [] school. ")
+    # https://apps.bwsix.edly.io/learning/course/course-v1:bwsix+BWSI20+2026
 if __name__ == "__main__":
     main()
