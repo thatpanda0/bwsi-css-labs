@@ -4,12 +4,12 @@ Source: https://leetcode.com/problems/maximum-subarray/
 """
 
 def max_subarray_sum(nums: list[int]) -> int:
-    max_current = max_global = nums[0]
-    for num in nums:
-        max_current = max(num, max_current + num)
-        max_global = max(max_global, max_current)
-        # will fix later, am debugging EFI right now
-    return max_global
+    # Kadane's
+    res = mE =  nums[0]
+    for i in range(1, len(nums)):
+        mE = max(nums[i], mE + nums[i])
+        res = max(res, mE)
+    return res
 
 # tests
 def main():
